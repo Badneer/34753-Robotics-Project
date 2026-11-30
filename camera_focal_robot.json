@@ -1,0 +1,11 @@
+{
+  "f": 626.2063226714598,
+  "width": 640,
+  "height": 480,
+  "k1": 0.06507312969495077,
+  "f_std": 8.508740818516308,
+  "rms_px": 0.20998804048691677,
+  "pictures": 36,
+  "marker_mm": 40.0,
+  "method": "tilted ArUco marker, cv2.calibrateCamera"
+}
