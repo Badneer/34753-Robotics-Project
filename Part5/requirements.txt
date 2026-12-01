@@ -1,0 +1,6 @@
+# Use a virtual environment. Install only this OpenCV distribution (ArUco + GUI).
+# These are compatibility ranges, not a lock of the original lab environment.
+numpy>=1.24,<2
+opencv-contrib-python>=4.6,<5
+dynamixel-sdk>=3.7,<5
+pyserial>=3.5,<4
