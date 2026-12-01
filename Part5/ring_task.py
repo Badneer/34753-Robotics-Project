@@ -7,10 +7,14 @@ import time
 
 os.environ.setdefault("OPENCV_LOG_LEVEL", "SILENT")
 os.environ.setdefault("OPENCV_VIDEOIO_MSMF_ENABLE_HW_TRANSFORMS", "0")
+
 import cv2
 import numpy as np
+
 HERE = os.path.dirname(os.path.abspath(__file__))
+
 import vision
+
 TABLE_Z_MM = 0.0
 CAMERA_ROLL_DEG = 0
 LOOK_Q234 = (30.0, -100.0, -90.0)
